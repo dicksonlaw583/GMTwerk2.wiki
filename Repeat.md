@@ -20,7 +20,7 @@ new RepeatActor(interval, repeats, onIterate, <opts>)
 
 ## Options
 
-- `{bool} deltaTime`: Whether this delay runs using delta time. Default: Value set for `GMTWERK_DEFAULT_TIME_MODE`
+- `{bool} deltaTime`: Whether this actor runs using delta time. Default: Value set for `GMTWERK_DEFAULT_TIME_MODE`
 - `{method} onDone`: Action to perform after the last iteration.
 - `{method} onStop`: Action to perform if explicitly stopped.
 - `{real|int64} time`: The time to wait until the first iteration. Default: Value set for `interval`

@@ -14,7 +14,7 @@ new DelayActor(time, onDone, <opts>)
 
 ## Options
 
-- `{bool} deltaTime`: Whether this delay runs using delta time. Default: Value set for `GMTWERK_DEFAULT_TIME_MODE`
+- `{bool} deltaTime`: Whether this actor runs using delta time. Default: Value set for `GMTWERK_DEFAULT_TIME_MODE`
 - `{method} onStop`: Action to perform if explicitly stopped.
 
 ## Examples
