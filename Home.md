@@ -29,6 +29,8 @@ Welcome to the official GMTwerk 2 wiki!
 
 - [LogValue](LogValue): Record historical values of a variable over time.
 - [TrackValue](TrackValue): Synchronize pairs of values by smoothly transitioning one value to the other when they become unequal.
+- [WhenToggle](WhenToggle): Given a condition method, run some specified action when the condition changes from false to true or vice versa.
+- [WhenTrue](WhenTrue): Given a condition method, run some specified action and finish when the condition changes from false to true.
 
 ## For Contributors
 
