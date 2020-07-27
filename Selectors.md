@@ -29,7 +29,7 @@ Tween(InstanceVar("image_alpha"), 1);
 ### Using a Custom Selector
 ```
 function AlphaSelector(_inst) constructor {
-	inst = is_undefined(_inst) ? id : _inst;
+	inst = _inst;
 	
 	static exists = function() {
 		return instance_exists(inst);
@@ -43,6 +43,10 @@ function AlphaSelector(_inst) constructor {
 		inst.image_alpha = val;
 		return self;
 	};
+}
+
+function Alpha(inst) {
+	return new AlphaSelector(is_undefined(inst) ? id : inst);
 }
 ```
 
