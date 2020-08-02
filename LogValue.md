@@ -14,7 +14,7 @@ new LogValueActor(subject, size, interval, <opts>)
 
 ## Parameters
 
-- `{GMTwerkActor} subject`: The subject selector to get values from.
+- `{GMTwerkSelector} subject`: The subject selector to get values from.
 - `{int} size`: Maximum number of old values to retain. If this size is reached, the oldest values will be discarded to make way for new ones. Can be `infinity` to keep track of as many as memory will allow.
 - `{real|int64} interval`: The time interval between logging attempts. You can set it to:
 	- A value greater than 0: Log subject values periodically.
