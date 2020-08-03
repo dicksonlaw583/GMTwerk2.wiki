@@ -6,13 +6,31 @@ Welcome to the official GMTwerk 2 wiki!
 - [Central Idea](Central-Idea)
 - [Selectors](Selectors)
 - [Helper-Hosted vs. Self-Hosted](Helper-Hosted-vs-Self-Hosted)
+- [Blend Kernels](Blend-Kernels)
+- [Tweening Equations](Tweening-Equations)
 
 ## Actors
 
-### Animation
+### One-Way Animation
 
 - [Tween](Tween): Smoothly animate a variable to a new value over time.
-- [Twerk](Twerk): Animate a variable to and from a target value over time.
+- [ZenosTween](ZenosTween): Animate a variable to a new value by going a fraction of the distance every step, then snapping when the distance falls under a tolerance.
+- [StepTween](StepTween): Animate a variable to a new value by taking a fixed increment every step.
+- [ChannelTween](ChannelTween): Smoothly animate a variable to a new value over time using a channel from an animation curve.
+
+### Back-and-Forth Animation
+
+- [WaveTwerk](WaveTwerk): Animate a variable to and from a target value over time.
+- [FlashTwerk](FlashTwerk): Periodically or randomly toggle a variable between the original and target value over time.
+- [ShakeTwerk](ShakeTwerk): Animate a variable to random values between the original and target value every step.
+- [ChannelTwerk](ChannelTwerk): Animate a variable to and from a target value over time using a channel from an animation curve.
+
+### Value-Tracking Animation
+
+- [TrackValue](TrackValue): Synchronize pairs of values by smoothly transitioning one value to the other when they become unequal.
+- [ZenosTrack](ZenosTrack): Continually make one value go a fraction of the distance to the other, then snapping when the distance falls under a tolerance.
+- [StepTrack](StepTrack): Continually step one value towards the other.
+- [ChannelTrack](ChannelTrack): Synchronize pairs of values by smoothly transitioning one value to the other using an animation curve channel when they become unequal.
 
 ### Timing
 
@@ -28,7 +46,6 @@ Welcome to the official GMTwerk 2 wiki!
 ### Background Work
 
 - [LogValue](LogValue): Record historical values of a variable over time.
-- [TrackValue](TrackValue): Synchronize pairs of values by smoothly transitioning one value to the other when they become unequal.
 - [WhenToggle](WhenToggle): Given a condition method, run some specified action when the condition changes from false to true or vice versa.
 - [WhenTrue](WhenTrue): Given a condition method, run some specified action and finish when the condition changes from false to true.
 
@@ -36,3 +53,4 @@ Welcome to the official GMTwerk 2 wiki!
 
 - [The Test Suite](The-Test-Suite)
 - [Contribution Policy](Contribution-Policy)
+
