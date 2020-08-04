@@ -27,7 +27,7 @@ Welcome to the official GMTwerk 2 wiki!
 
 ### Value-Tracking Animation
 
-- [TrackValue](TrackValue): Synchronize pairs of values by smoothly transitioning one value to the other when they become unequal.
+- [Track](Track): Synchronize pairs of values by smoothly transitioning one value to the other when they become unequal.
 - [ZenosTrack](ZenosTrack): Continually make one value go a fraction of the distance to the other, then snapping when the distance falls under a tolerance.
 - [StepTrack](StepTrack): Continually step one value towards the other.
 - [ChannelTrack](ChannelTrack): Synchronize pairs of values by smoothly transitioning one value to the other using an animation curve channel when they become unequal.
