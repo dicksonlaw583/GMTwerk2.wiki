@@ -24,6 +24,7 @@ Welcome to the official GMTwerk 2 wiki!
 - [FlashTwerk](FlashTwerk): Periodically or randomly toggle a variable between the original and target value over time.
 - [ShakeTwerk](ShakeTwerk): Animate a variable to random values between the original and target value every step.
 - [ChannelTwerk](ChannelTwerk): Animate a variable to and from a target value over time using a channel from an animation curve.
+- [DubstepTwerk](DubstepTwerk): Animate a variable to and from a target value using tweening equations.
 
 ### Value-Tracking Animation
 

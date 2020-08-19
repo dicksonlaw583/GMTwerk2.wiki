@@ -10,7 +10,7 @@ Self-Hosted Syntax
 new ChannelTweenActor(subject, target, time, channel, <opts>)
 ```
 
-`ChannelTween` `Tween` smoothly animates a variable to a new value over time using the behaviour of a channel from an animation curve.
+`ChannelTween` smoothly animates a variable to a new value over time using the behaviour of a channel from an animation curve.
 
 ## Parameter
 
