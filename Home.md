@@ -2,12 +2,11 @@ Welcome to the official GMTwerk 2 wiki!
 
 ## Basic Concepts
 
-- [Installing GMTwerk 2](Installing-GMTwerk-2)
 - [Central Idea](Central-Idea)
 - [Selectors](Selectors)
-- [Helper-Hosted vs. Self-Hosted](Helper-Hosted-vs-Self-Hosted)
 - [Blend Kernels](Blend-Kernels)
 - [Tweening Equations](Tweening-Equations)
+- [Helper-Hosted vs. Self-Hosted](Helper-Hosted-vs-Self-Hosted)
 
 ## Actors
 
