@@ -26,7 +26,7 @@ new DubstepTwerkActor(subject, target, times, length, <opts>)
 ## Options
 
 - `{method} backward`: The tweening equation for animating from the target value back to the source value. Default: `te_swing`
-- `{script} blend`: Specify a [blend kernel](Blend-Kernel) to use with the value. Default: None
+- `{script} blend`: Specify a [blend kernel](Blend-Kernels) to use with the value. Default: None
 - `{method} forward`: The tweening equation for animating from the source value to the target value. Default: `te_swing`
 - `{bool} deltaTime`: Whether this actor runs using delta time. Default: Value set for `GMTWERK_DEFAULT_TIME_MODE`
 - `{method} onDone`: Action to perform after the target value is reached.

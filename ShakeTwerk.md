@@ -25,7 +25,7 @@ new ShakeTwerkActor(subject, target, times, length, <opts>)
 
 ## Options
 
-- `{script} blend`: Specify a [blend kernel](Blend-Kernel) to use with the value. Default: None
+- `{script} blend`: Specify a [blend kernel](Blend-Kernels) to use with the value. Default: None
 - `{method|undefined} decay`: The tweening equation to use to decay the amplitude down to 0 over the duration of the shake. If set to `undefined`, the amplitude remains constant. Default: `te_quadratic_out`
 - `{bool} deltaTime`: Whether this actor runs using delta time. Default: Value set for `GMTWERK_DEFAULT_TIME_MODE`
 - `{method} onDone`: Action to perform after the target value is reached.

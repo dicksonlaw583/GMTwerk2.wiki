@@ -24,7 +24,7 @@ new ZenosTrackActor(subject, target, fraction, <opts>)
 
 ## Options
 
-- `{script} blend`: Specify a [blend kernel](Blend-Kernel) to use with the value. Default: None
+- `{script} blend`: Specify a [blend kernel](Blend-Kernels) to use with the value. Default: None
 - `{bool} deltaTime`: Whether this actor runs using delta time. Default: Value set for `GMTWERK_DEFAULT_TIME_MODE`
 - `{method} onDone`: Action to perform when `done()` is explicitly called.
 - `{method} onLost`: Action to perform when the subject selector becomes inaccessible.

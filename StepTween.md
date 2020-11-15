@@ -24,7 +24,7 @@ new StepTweenActor(subject, target, step, <opts>)
 
 ## Options
 
-- `{script} blend`: Specify a [blend kernel](Blend-Kernel) to use with the value. Default: None
+- `{script} blend`: Specify a [blend kernel](Blend-Kernels) to use with the value. Default: None
 - `{bool} deltaTime`: Whether this actor runs using delta time. Default: Value set for `GMTWERK_DEFAULT_TIME_MODE`
 - `{bool} integerOnly`: Whether to set the selector only to integers while animating. Default: `false`
 - `{method} onDone`: Action to perform after the target value is reached.

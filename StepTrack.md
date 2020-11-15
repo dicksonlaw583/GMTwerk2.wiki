@@ -24,7 +24,7 @@ new StepTrackActor(subject, target, step, <opts>)
 
 ## Options
 
-- `{script} blend`: Specify a [blend kernel](Blend-Kernel) to use with the value. Default: None
+- `{script} blend`: Specify a [blend kernel](Blend-Kernels) to use with the value. Default: None
 - `{bool} deltaTime`: Whether this actor runs using delta time. Default: Value set for `GMTWERK_DEFAULT_TIME_MODE`
 - `{bool} integerOnly`: Whether to set the selector only to integers while animating. Default: `false`
 - `{method} onDone`: Action to perform when `done()` is explicitly called.
@@ -73,4 +73,3 @@ if (mouse_check_button_released(mb_left) && position_meeting(mouse_x, mouse_y, i
 }
 _image_index = checked ? image_number-1 : 0;
 ```
-
