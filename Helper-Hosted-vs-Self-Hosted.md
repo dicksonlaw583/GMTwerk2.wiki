@@ -23,20 +23,17 @@ This will spawn an instance of `__gmtwerk_host__` if it doesn't exist, which con
 
 ## Self-Hosted
 
-When helper hosting is not applicable or if you are adding sub-actions for the `Workflow` actor, you can use the self-hosted syntax.
-
-1. Create an internal `GMTwerkBank`, then call its `act(1)` method every step.
-2. Actors should be created using the `new` keyword with the full actor name (notice that they all end with `Actor`), then enqueued using the bank's `add()` method.
+When helper hosting is not applicable, you can use the self-hosted syntax. Just add `gmtwerk_host();` to the Create event, and `gmtwerk_run();` to the Step event. This will add a `GMTwerkBank` named `__gmtwerk_self_host__` in the current instance and run it every step.
 
 Create:
 ```
-twerks = new GMTwerkBank();
-twerks.add(new DelayActor(function() {
+gmtwerk_host();
+Delay(500, function() {
     show_message("Hello World!");
-}));
+});
 ```
 
 Step:
 ```
-twerks.act(1);
+gmtwerk_run();
 ```

@@ -7,6 +7,7 @@ Some GMTwerk actors such as [Tween](Tween), [Track](Track), [ShakeTwerk](ShakeTw
 - `tb_angle`: The value being interpolated is an angle in degrees. Transition in the closest direction by angle difference, automatically wrapping at the 0-360 point.
 - `tb_hsv`: The value being interpolated is a colour. Transition in the closest direction by hue difference, and handle saturation and value linearly and independently.
 - `tb_rgb`: The value being interpolated is a colour. Transition red, green and blue linearly and independently.
+- `tb_vector`: The value being interpolated is an array of values. This can be used with multi-valued selectors targeting many single values, or single-valued selectors targeting arrays.
 
 ## Examples
 
