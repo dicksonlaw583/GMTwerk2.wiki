@@ -1,13 +1,7 @@
 # `WhenToggle`
 
-Normal Syntax:
 ```
 WhenToggle(condition, onFalseTrue, onTrueFalse, <opts>)
-```
-
-Self-Hosted Syntax
-```
-new WhenToggleActor(condition, onFalseTrue, onTrueFalse, <opts>)
 ```
 
 `WhenToggle` runs some specified action when the given condition changes from false to true or vice versa between steps.
