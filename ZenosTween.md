@@ -1,13 +1,7 @@
 # `ZenosTween`
 
-Normal Syntax:
 ```
 ZenosTween(subject, target, fraction, <opts>)
-```
-
-Self-Hosted Syntax
-```
-new ZenosTweenActor(subject, target, fraction, <opts>)
 ```
 
 `ZenosTween` smoothly animates a variable to a new value by going a fraction of the distance to the target every step, then snapping when the distance falls under a tolerance (default 1).
@@ -38,7 +32,7 @@ new ZenosTweenActor(subject, target, fraction, <opts>)
 Turn red and then fade back to white.
 
 ```
-ZenosTween(InstanceVar("image_blend").set(c_red), c_white, 0.20, "blend", tb_rgb);
+ZenosTween(InstanceVar("image_blend").set(c_red), c_white, 0.20, ["blend", tb_rgb]);
 ```
 
 ### Example 2
@@ -50,4 +44,3 @@ Animate a logo to ease in from above with a fade-in effect.
 ZenosTween(InstanceVar("y").set(y-sprite_height), ystart, 0.16);
 ZenosTween(InstanceVar("image_alpha").set(0), 1, 0.16);
 ```
-
