@@ -1,13 +1,7 @@
 # `Workflow`
 
-Normal Syntax:
 ```
 Workflow(actions, <opts>)
-```
-
-Self-Hosted Syntax:
-```
-new WorkflowActor(actions, <opts>)
 ```
 
 `Workflow` runs an array of action methods in order, starting the next when the current one is done. These methods can optionally return GMTwerk actors, in which case `Workflow` will wait for it to finish before moving onto the next action method.
@@ -59,7 +53,9 @@ Workflow([
 		function() {
 				return Tween(InstanceVar("image_alpha"), 0, 750);
 		}
-], "onDone", function() {
+], [
+	"onDone", function() {
 		instance_destroy();
-});
+	}
+]);
 ```
