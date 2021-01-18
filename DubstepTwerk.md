@@ -1,13 +1,7 @@
 # `DubstepTwerk`
 
-Normal Syntax:
 ```
 DubstepTwerk(subject, target, times, length, <opts>)
-```
-
-Self-Hosted Syntax
-```
-new DubstepTwerkActor(subject, target, times, length, <opts>)
 ```
 
 `DubstepTwerk` uses tweening equations to animate a selector's value to and then from a target value.
@@ -41,7 +35,7 @@ Make a lightbulb sprite go back and forth between red and green.
 
 **Create event (`obj_lightbulb`)**
 ```
-DubstepTwerk(InstanceVar("image_blend").set(c_red), c_lime, infinity, 1000, "blend", tb_rgb);
+DubstepTwerk(InstanceVar("image_blend").set(c_red), c_lime, infinity, 1000, ["blend", tb_rgb]);
 ```
 
 ### Example 2
@@ -50,5 +44,5 @@ Make a logo jump up and then land with a bouncing effect once.
 
 **Create event (`obj_logo`)**
 ```
-DubstepTwerk(InstanceVar("y"), y-96, 1, 1000, "forward", te_quadratic_out, "backward", te_bounce_out);
+DubstepTwerk(InstanceVar("y"), y-96, 1, 1000, ["forward", te_quadratic_out, "backward", te_bounce_out]);
 ```
