@@ -20,7 +20,7 @@ You can either use the selectors that ship with GMTwerk 2 to control common prop
 
 ### Multiple Values
 
-*Note: When used with tween- or twerk-type actors, the blend kernel should be set to `tb_vector`.*
+*Note: When used with tween-, track- or twerk-type actors, the blend kernel should be set to `tb_vector`.*
 
 - `InstanceVec(names[], <inst>)`: Return an `InstanceVecSelector` pointed at the given array of instance variable names. If `inst` is not specified, it is assumed to be the `id` of the current instance.
 - `GlobalVec(names[])`: Return a `GlobalVecSelector` pointed at the given array of global variable names.
@@ -41,7 +41,7 @@ Tween(InstanceVar("image_alpha"), 1, 1000);
 image_xscale = 0;
 image_yscale = 0;
 scale = 1;
-Tween(InstanceVec(["image_xscale", "image_yscale"]), InstanceVec(["scale", "scale"]), 1000, "blend", tb_vector);
+Tween(InstanceVec(["image_xscale", "image_yscale"]), InstanceVec(["scale", "scale"]), 1000, ["blend", tb_vector]);
 ```
 
 ### Using a Custom Selector
