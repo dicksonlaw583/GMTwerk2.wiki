@@ -1,13 +1,7 @@
 # `Delay`
 
-Normal Syntax:
 ```
 Delay(time, onDone, <opts>)
-```
-
-Self-Hosted Syntax:
-```
-new DelayActor(time, onDone, <opts>)
 ```
 
 `Delay` executes some method in the future after a certain delay. This is designed to replace one-shot alarms.
