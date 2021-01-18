@@ -1,13 +1,7 @@
 # `ChannelTrack`
 
-Normal Syntax:
 ```
-Track(subject, target, time, channel, <opts>)
-```
-
-Self-Hosted Syntax
-```
-new TrackActor(subject, target, time, channel, <opts>)
+ChannelTrack(subject, target, time, channel, <opts>)
 ```
 
 `ChannelTrack` smoothly synchronizes a value with another by tweening with an animation curve channel whenever the two values become different.
