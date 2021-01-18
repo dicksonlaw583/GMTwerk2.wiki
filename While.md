@@ -1,13 +1,7 @@
 # `While`
 
-Normal Syntax:
 ```
 While(interval, condition, onIterate, <opts>)
-```
-
-Self-Hosted Syntax:
-```
-new WhileActor(interval, condition, onIterate, <opts>)
 ```
 
 `While` repeats an action periodically as long as the given condition method is true.
@@ -64,8 +58,10 @@ if (distance_to_object(obj_player) < range && is_undefined(shooter)) {
             speed = 6;
             direction = point_direction(x, y, obj_player.x, obj_player.y);
         }
-    }, "onDone", function() {
-        shooter = undefined;
-    });
+    }, [
+        "onDone", function() {
+            shooter = undefined;
+        }
+    ]);
 }
 ```
