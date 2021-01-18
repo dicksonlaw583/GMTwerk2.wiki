@@ -1,13 +1,7 @@
 # `Track`
 
-Normal Syntax:
 ```
 Track(subject, target, time, <opts>)
-```
-
-Self-Hosted Syntax
-```
-new TrackActor(subject, target, time, <opts>)
 ```
 
 `Track` smoothly synchronizes a value with another by tweening whenever the two values become different.
@@ -45,7 +39,7 @@ image_speed = 0;
 open = false;
 image_index = 0;
 _image_index = 0;
-Track(InstanceVar("image_index"), InstanceVar("_image_index"), 750, "type", te_linear);
+Track(InstanceVar("image_index"), InstanceVar("_image_index"), 750, ["type", te_linear]);
 ```
 
 **Step event (`obj_door`)**
