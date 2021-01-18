@@ -1,13 +1,7 @@
 # `StepTween`
 
-Normal Syntax:
 ```
 StepTween(subject, target, step, <opts>)
-```
-
-Self-Hosted Syntax
-```
-new StepTweenActor(subject, target, step, <opts>)
 ```
 
 `StepTween` animates a variable to a new value by taking fixed-size increments every step, then snapping when close enough.
@@ -59,4 +53,3 @@ draw_set_font(fnt_text);
 draw_set_colour(c_red);
 draw_text(x, y, string_copy(text, 1, textProgress));
 ```
-
