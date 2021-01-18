@@ -1,13 +1,7 @@
 # `Tween`
 
-Normal Syntax:
 ```
 Tween(subject, target, time, <opts>)
-```
-
-Self-Hosted Syntax
-```
-new TweenActor(subject, target, time, <opts>)
 ```
 
 `Tween` smoothly animates a variable to a new value over time.
@@ -39,7 +33,7 @@ Animate a logo to drop down from above with a bouncing effect.
 
 **Create event (`obj_logo`)**
 ```
-Tween(InstanceVar("y").set(-sprite_height), ystart, 750, "type", te_bounce_out);
+Tween(InstanceVar("y").set(-sprite_height), ystart, 750, ["type", te_bounce_out]);
 ```
 
 ### Example 2
@@ -50,8 +44,8 @@ Animate a logo to fade in while spinning.
 ```
 var duration = 1000;
 var equation = te_quadratic_out;
-Tween(InstanceVar("image_alpha").set(0), 1, duration, "type", equation);
-Tween(InstanceVar("image_xscale").set(0), 1, duration, "type", equation);
-Tween(InstanceVar("image_yscale").set(0), 1, duration, "type", equation);
-Tween(InstanceVar("image_angle").set(270), 0, duration, "type", equation);
+Tween(InstanceVar("image_alpha").set(0), 1, duration, ["type", equation]);
+Tween(InstanceVar("image_xscale").set(0), 1, duration, ["type", equation]);
+Tween(InstanceVar("image_yscale").set(0), 1, duration, ["type", equation]);
+Tween(InstanceVar("image_angle").set(270), 0, duration, ["type", equation]);
 ```
