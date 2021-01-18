@@ -1,13 +1,7 @@
 # `ChannelTwerk`
 
-Normal Syntax:
 ```
 ChannelTwerk(subject, target, times, length, channel, <opts>)
-```
-
-Self-Hosted Syntax
-```
-new ChannelTwerkActor(subject, target, times, length, channel, <opts>)
 ```
 
 `ChannelTwerk` animates a selector to and from a target value using the behaviour of a channel from an animation curve.
