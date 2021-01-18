@@ -1,13 +1,7 @@
 # `WaveTwerk`
 
-Normal Syntax:
 ```
 WaveTwerk(subject, target, times, wavelength, <opts>)
-```
-
-Self-Hosted Syntax
-```
-new WaveTwerkActor(subject, target, times, wavelength, <opts>)
 ```
 
 `WaveTwerk` animates a selector to and from a target value using a wave specified by a function.
@@ -46,7 +40,7 @@ Make a logo wobble up and down.
 
 **Create event (`obj_logo`)**
 ```
-WaveTwerk(InstanceVar("y"), y-32, infinity, 1000, "positiveOnly", false);
+WaveTwerk(InstanceVar("y"), y-32, infinity, 1000, ["positiveOnly", false]);
 ```
 
 ### Example 2
@@ -61,7 +55,7 @@ draw_set_font(fnt_marquee);
 textWidth = string_width(text);
 
 // Move in position and twerk
-WaveTwerk(InstanceVar("x").set(room_width), -textWidth, 2, 4000, "wave", tw_sawtooth);
+WaveTwerk(InstanceVar("x").set(room_width), -textWidth, 2, 4000, ["wave", tw_sawtooth]);
 ```
 
 **Draw event (`obj_text_marquee`)**
