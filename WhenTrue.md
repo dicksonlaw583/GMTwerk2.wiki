@@ -1,13 +1,7 @@
 # `WhenTrue`
 
-Normal Syntax:
 ```
 WhenTrue(condition, onDone, <opts>)
-```
-
-Self-Hosted Syntax
-```
-new WhenTrueActor(condition, onDone, <opts>)
 ```
 
 `WhenTrue` runs some specified action and finishes when the given condition changes from false to true.
