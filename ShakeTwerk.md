@@ -1,13 +1,7 @@
 # `ShakeTwerk`
 
-Normal Syntax:
 ```
 ShakeTwerk(subject, target, times, length, <opts>)
-```
-
-Self-Hosted Syntax
-```
-new ShakeTwerkActor(subject, target, times, length, <opts>)
 ```
 
 `ShakeTwerk` creates a randomized shaking effect between the selector's current value and the target value, with an optional decay over time.
@@ -72,7 +66,10 @@ if (random(1) < 1/room_speed) {
 **Create event (`obj_logo_noise`)**
 ```
 image_alpha = random_range(0.2, 0.8);
-ShakeTwerk(InstanceVar("x"), x+4, 1, irandom_range(500, 1000), "decay", undefined, "onDone", function() {
-	instance_destroy();
-});
+ShakeTwerk(InstanceVar("x"), x+4, 1, irandom_range(500, 1000), [
+	"decay", undefined,
+	"onDone", function() {
+		instance_destroy();
+	}
+]);
 ```
