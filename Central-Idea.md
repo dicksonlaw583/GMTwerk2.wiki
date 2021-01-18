@@ -45,7 +45,11 @@ GMTwerk 2 comes with many different actors for various tasks. If you are new to 
 
 ### Animating Values
 
-These actors help you animate values smoothly.
+These help you animate values smoothly. There are 3 main types:
+
+- "Tweens" move one way and end up at the target value.
+- "Twerks" move back and forth between the target value and the original value, ending at the original value.
+- "Tracks" monitor two selectors, and when their values become different, move the first selector towards the second selector.
 
 - [`Tween`](Tween): Select a value and transition it to a target value over a set amount of time.
 - [`ZenosTween`](ZenosTween): Select a value and transition it to a target value by a fraction of the distance every step.
