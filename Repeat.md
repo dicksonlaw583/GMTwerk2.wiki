@@ -1,13 +1,7 @@
 # `Repeat`
 
-Normal Syntax:
 ```
 Repeat(interval, repeats, onIterate, <opts>)
-```
-
-Self-Hosted Syntax:
-```
-new RepeatActor(interval, repeats, onIterate, <opts>)
 ```
 
 `Repeat` repeats an action periodically for a specified number of times. This is designed to replace self-restarting alarms.
@@ -54,9 +48,11 @@ if (keyboard_check_pressed(vk_space) && can_shoot) {
 	can_shoot = false;
     shooter = Repeat(250, 5, function() {
 		instance_create_layer(x, y, layer, obj_bullet);
-	}, "onDone", function() {
-		can_shoot = true;
-		shooter = undefined;
-	});
+	}, [
+		"onDone", function() {
+			can_shoot = true;
+			shooter = undefined;
+		}
+	]);
 }
 ```
