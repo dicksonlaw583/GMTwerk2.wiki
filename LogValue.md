@@ -1,13 +1,7 @@
 # `LogValue`
 
-Normal Syntax:
 ```
 LogValue(subject, size, interval, <opts>)
-```
-
-Self-Hosted Syntax:
-```
-new LogValueActor(subject, size, interval, <opts>)
 ```
 
 `LogValue` periodically logs historical values of the given subject selector.
@@ -46,9 +40,11 @@ Show debug messages for whenever a global variable changes.
 
 **Create event (`obj_controller`)**
 ```
-LogValue(GlobalVar("points"), 1, 0, "onLog", function(v) {
-	show_debug_message("Score changed to: " + string(v));
-});
+LogValue(GlobalVar("points"), 1, 0, [
+	"onLog", function(v) {
+		show_debug_message("Score changed to: " + string(v));
+	}
+]);
 ```
 
 ### Example 2
@@ -79,4 +75,3 @@ for (var i = 0; i < trail_n; ++i) {
 }
 draw_self();
 ```
-
