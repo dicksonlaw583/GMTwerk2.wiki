@@ -1,13 +1,7 @@
 # `StepTrack`
 
-Normal Syntax:
 ```
 StepTrack(subject, target, step, <opts>)
-```
-
-Self-Hosted Syntax
-```
-new StepTrackActor(subject, target, step, <opts>)
 ```
 
 `StepTrack` syncrhonizes a variable to another by taking fixed-size increments every step, then snapping when close enough.
