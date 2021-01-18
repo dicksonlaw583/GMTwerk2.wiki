@@ -1,13 +1,7 @@
 # Itinerary
 
-Normal Syntax:
 ```
 Itinerary(time, itinerary, <opts>)
-```
-
-Self-Hosted Syntax
-```
-new ItineraryActor(time, itinerary, <opts>)
 ```
 
 `Itinerary` keeps an internal clock and performs actions at specified time points, then finishes after the last action is done. This can be used to replace timelines.
@@ -83,9 +77,11 @@ if (keyboard_check(vk_space) && can_shoot) {
         }
         hasNext: function() { return _i < 6; },
         next: function() { index += 250; ++_i; },
-    }, "onDone", function() {
-        can_shoot = true;
-        shooter = undefined;
-    });
+    }, [
+        "onDone", function() {
+            can_shoot = true;
+            shooter = undefined;
+        }
+    ]);
 }
 ```
