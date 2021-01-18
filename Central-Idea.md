@@ -59,6 +59,18 @@ These help you animate values smoothly. There are 3 main types:
 - [`ShakeTwerk`](ShakeTwerk): Create a shaking effect centered at the current value and vibrating up to the target value.
 - [`WaveTwerk`](WaveTwerk): Transition back and forth between the current value and a target value.
 
+## Passing Options
+
+All GMTwerk 2 actors come with an optional `<opts>` argument for additional options, which takes an array of alternating key-value entries. Consult the entry for each actor type for what is accepted. Here is an example of using the `onDone` option in `Tween`:
+
+```
+Tween(InstanceVar("image_alpha"), 0, 500, [
+    "onDone", function() {
+        instance_destroy();
+    }
+]);
+```
+
 ## The Lifecycle of a GMTwerk 2 Actor
 
 All GMTwerk 2 actors inherit off the `GMTwerkActor` class, which is a self-contained finite state machine implementing 5 states as illustrated below (each is a value in the `GMTWERK_STATE` enum):
