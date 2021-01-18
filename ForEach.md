@@ -1,13 +1,7 @@
 # `ForEach`
 
-Normal Syntax:
 ```
 ForEach(interval, iterable, onIterate, <opts>)
-```
-
-Self-Hosted Syntax:
-```
-new ForEachActor(interval, iterable, onIterate, <opts>)
 ```
 
 `ForEach` repeats an action for each entry in an array or iterator. On each iteration, the action will be given the value and index of the current value.
@@ -55,4 +49,3 @@ ForEach(500, {
 	instance_create_layer(x+dx, y, layer, obj_soldier);
 });
 ```
-
