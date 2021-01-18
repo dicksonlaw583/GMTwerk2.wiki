@@ -1,13 +1,7 @@
 # `ZenosTrack`
 
-Normal Syntax:
 ```
 ZenosTrack(subject, target, fraction, <opts>)
-```
-
-Self-Hosted Syntax
-```
-new ZenosTrackActor(subject, target, fraction, <opts>)
 ```
 
 `ZenosTrack` smoothly synchronizes a variable with another variable by going a fraction of the distance to the target every step, then snapping when the distance falls under a tolerance (default 1).
@@ -56,7 +50,7 @@ hint_alpha = 0;
 _hint_alpha = 0;
 top_margin = 64;
 spacing = 4;
-hint = "You should do XYZ.";
+hint = "You should head north.";
 ZenosTrack(InstanceVar("hint_alpha"), InstanceVar("_hint_alpha"), 0.1);
 ```
 
