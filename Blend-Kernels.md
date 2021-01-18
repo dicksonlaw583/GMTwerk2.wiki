@@ -16,7 +16,7 @@ Some GMTwerk actors such as [Tween](Tween), [Track](Track), [ShakeTwerk](ShakeTw
 Create:
 ```
 targetDirection = image_angle;
-StepTrack(InstanceVar("image_angle"), InstanceVar("targetDirection"), 4, "blend", tb_angle);
+StepTrack(InstanceVar("image_angle"), InstanceVar("targetDirection"), 4, ["blend", tb_angle]);
 ```
 
 Step:
@@ -32,7 +32,7 @@ Create:
 ```
 image_blend = c_red;
 targetColour = c_red;
-ZenosTrack(InstanceVar("image_blend"), InstanceVar("targetColour"), 0.05, "blend", tb_rgb);
+ZenosTrack(InstanceVar("image_blend"), InstanceVar("targetColour"), 0.05, ["blend", tb_rgb]);
 ```
 *Note: You can also use `tb_hsv` here, but it will give a different effect.*
 
