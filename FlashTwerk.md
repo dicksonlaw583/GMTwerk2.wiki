@@ -1,13 +1,7 @@
 # `FlashTwerk`
 
-Normal Syntax:
 ```
 FlashTwerk(subject, target, times, onTime, offTime, <opts>)
-```
-
-Self-Hosted Syntax
-```
-new FlashTwerkActor(subject, target, times, onTime, offTime, <opts>)
 ```
 
 `FlashTwerk` jumps a selector to and from a target value.
@@ -41,7 +35,7 @@ Make a unit blink every 2 seconds. Its frame 0 has open eyes and frame 1 closed 
 **Create event (`obj_unit`)**
 ```
 image_speed = 0;
-blink = FlashTwerk(InstanceVar("image_index").set(0), 1, infinity, 150, 2000, "flashOn", false);
+blink = FlashTwerk(InstanceVar("image_index").set(0), 1, infinity, 150, 2000, ["flashOn", false]);
 ```
 
 ### Example 2
@@ -59,7 +53,7 @@ showHp = true;
 ```
 if (hp < 10) {
 	if (is_undefined(lowHpFlash)) {
-		lowHpFlash = FlashTwerk(InstanceVar("showHp"), false, 250, 250);
+		lowHpFlash = FlashTwerk(InstanceVar("showHp"), false, infinity, 250, 250);
 	}
 } else {
 	if (!is_undefined(lowHpFlash)) {
