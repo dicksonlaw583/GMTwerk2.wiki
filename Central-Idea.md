@@ -2,7 +2,7 @@
 
 ## Overview
 
-GMTwerk 2 aims to package common Step event code patterns into lightweight "actors", then queue them aside to run in the background. This reduces the size of Step event code and allows follow-up actions to be specified at source.
+GMTwerk 2 aims to package common Step event code patterns into lightweight "actors", then queue them aside into "banks". These "banks" can then run enqueued "actors" in the background. This reduces the size of Step event code and allows follow-up actions to be specified at source.
 
 ### Example: Replacing Self-Restarting Alarm Event with `Repeat`
 
