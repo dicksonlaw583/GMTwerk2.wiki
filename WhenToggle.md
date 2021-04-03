@@ -14,6 +14,7 @@ WhenToggle(condition, onFalseTrue, onTrueFalse, <opts>)
 
 ## Options
 
+- `{GMTwerkBank} bank`: Specify a [custom bank](Helper-Hosted-vs-Self-Hosted#custom-banks) to enqueue into.
 - `{bool} deltaTime`: Whether this actor runs using delta time. Default: Value set for `GMTWERK_DEFAULT_TIME_MODE`
 - `{method} onDone`: Action to perform if the `done` method is explicitly called.
 - `{method} onStop`: Action to perform if explicitly stopped.

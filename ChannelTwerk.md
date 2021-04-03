@@ -6,7 +6,7 @@ ChannelTwerk(subject, target, times, length, channel, <opts>)
 
 `ChannelTwerk` animates a selector to and from a target value using the behaviour of a channel from an animation curve.
 
-## Parameter
+## Parameters
 
 - `{GMTwerkSelector} subject`: The subject selector.
 - `{real|int|colour} target`: The target value.
@@ -23,6 +23,7 @@ ChannelTwerk(subject, target, times, length, channel, <opts>)
 
 ## Options
 
+- `{GMTwerkBank} bank`: Specify a [custom bank](Helper-Hosted-vs-Self-Hosted#custom-banks) to enqueue into.
 - `{script} blend`: Specify a [blend kernel](Blend-Kernels) to use with the value. Default: None
 - `{bool} deltaTime`: Whether this actor runs using delta time. Default: Value set for `GMTWERK_DEFAULT_TIME_MODE`
 - `{method} onDone`: Action to perform after the target value is reached.

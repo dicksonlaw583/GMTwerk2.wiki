@@ -6,7 +6,7 @@ ChannelTween(subject, target, time, channel, <opts>)
 
 `ChannelTween` smoothly animates a variable to a new value over time using the behaviour of a channel from an animation curve.
 
-## Parameter
+## Parameters
 
 - `{GMTwerkSelector} subject`: The subject selector to get values from.
 - `{real|int} target`: The target value to get to.
@@ -22,6 +22,7 @@ ChannelTween(subject, target, time, channel, <opts>)
 
 ## Options
 
+- `{GMTwerkBank} bank`: Specify a [custom bank](Helper-Hosted-vs-Self-Hosted#custom-banks) to enqueue into.
 - `{script} blend`: Specify a [blend kernel](Blend-Kernels) to use with the value. Default: None
 - `{bool} deltaTime`: Whether this actor runs using delta time. Default: Value set for `GMTWERK_DEFAULT_TIME_MODE`
 - `{method} onDone`: Action to perform after the target value is reached.

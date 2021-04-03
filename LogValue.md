@@ -17,6 +17,7 @@ LogValue(subject, size, interval, <opts>)
 
 ## Options
 
+- `{GMTwerkBank} bank`: Specify a [custom bank](Helper-Hosted-vs-Self-Hosted#custom-banks) to enqueue into.
 - `{bool} deltaTime`: Whether this actor runs using delta time. Default: Value set for `GMTWERK_DEFAULT_TIME_MODE`
 - `{method} onDone`: Action to perform after the last iteration.
 - `{method} onLog`: Action to perform upon every time a new value is logged. Will be given the logged value as a parameter.

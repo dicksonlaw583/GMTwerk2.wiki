@@ -19,6 +19,7 @@ ShakeTwerk(subject, target, times, length, <opts>)
 
 ## Options
 
+- `{GMTwerkBank} bank`: Specify a [custom bank](Helper-Hosted-vs-Self-Hosted#custom-banks) to enqueue into.
 - `{script} blend`: Specify a [blend kernel](Blend-Kernels) to use with the value. Default: None
 - `{method|undefined} decay`: The tweening equation to use to decay the amplitude down to 0 over the duration of the shake. If set to `undefined`, the amplitude remains constant. Default: `te_quadratic_out`
 - `{bool} deltaTime`: Whether this actor runs using delta time. Default: Value set for `GMTWERK_DEFAULT_TIME_MODE`
