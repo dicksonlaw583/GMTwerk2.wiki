@@ -19,6 +19,8 @@ ShakeTwerk(subject, target, times, length, <opts>)
 
 ## Options
 
+See [Central Idea > Passing Options](Central-Idea#passing-options) for how to use the `<opts>` parameter.
+
 - `{GMTwerkBank} bank`: Specify a [custom bank](Helper-Hosted-vs-Self-Hosted#custom-banks) to enqueue into.
 - `{script} blend`: Specify a [blend kernel](Blend-Kernels) to use with the value. Default: None
 - `{method|undefined} decay`: The tweening equation to use to decay the amplitude down to 0 over the duration of the shake. If set to `undefined`, the amplitude remains constant. Default: `te_quadratic_out`

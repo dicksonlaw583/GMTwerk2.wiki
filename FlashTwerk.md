@@ -20,6 +20,8 @@ FlashTwerk(subject, target, times, onTime, offTime, <opts>)
 
 ## Options
 
+See [Central Idea > Passing Options](Central-Idea#passing-options) for how to use the `<opts>` parameter.
+
 - `{GMTwerkBank} bank`: Specify a [custom bank](Helper-Hosted-vs-Self-Hosted#custom-banks) to enqueue into.
 - `{bool} deltaTime`: Whether this actor runs using delta time. Default: Value set for `GMTWERK_DEFAULT_TIME_MODE`
 - `{bool} flashOn`: Whether to start at the target value (true) or at the source value (false). Default: true

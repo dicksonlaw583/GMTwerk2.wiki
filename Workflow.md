@@ -12,6 +12,8 @@ Workflow(actions, <opts>)
 
 ## Options
 
+See [Central Idea > Passing Options](Central-Idea#passing-options) for how to use the `<opts>` parameter.
+
 - `{GMTwerkBank} bank`: Specify a [custom bank](Helper-Hosted-vs-Self-Hosted#custom-banks) to enqueue into.
 - `{bool} deltaTime`: Whether this actor runs using delta time. **The subsidiary actors' `deltaTime` setting must all match this, no mixing of step-based and delta-time-based actors is allowed.** Default: Value set for `GMTWERK_DEFAULT_TIME_MODE`
 - `{method} onDone`: Action to perform after the last provided action method is done.

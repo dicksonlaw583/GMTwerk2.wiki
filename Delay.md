@@ -8,6 +8,8 @@ Delay(time, onDone, <opts>)
 
 ## Options
 
+See [Central Idea > Passing Options](Central-Idea#passing-options) for how to use the `<opts>` parameter.
+
 - `{GMTwerkBank} bank`: Specify a [custom bank](Helper-Hosted-vs-Self-Hosted#custom-banks) to enqueue into.
 - `{bool} deltaTime`: Whether this actor runs using delta time. Default: Value set for `GMTWERK_DEFAULT_TIME_MODE`
 - `{method} onStop`: Action to perform if explicitly stopped.

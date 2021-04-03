@@ -22,6 +22,8 @@ ChannelTrack(subject, target, time, channel, <opts>)
 
 ## Options
 
+See [Central Idea > Passing Options](Central-Idea#passing-options) for how to use the `<opts>` parameter.
+
 - `{GMTwerkBank} bank`: Specify a [custom bank](Helper-Hosted-vs-Self-Hosted#custom-banks) to enqueue into.
 - `{script} blend`: Specify a [blend kernel](Blend-Kernels) to use with the value. Default: None
 - `{bool} deltaTime`: Whether this actor runs using delta time. Default: Value set for `GMTWERK_DEFAULT_TIME_MODE`

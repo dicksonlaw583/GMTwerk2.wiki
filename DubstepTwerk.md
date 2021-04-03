@@ -19,6 +19,8 @@ DubstepTwerk(subject, target, times, length, <opts>)
 
 ## Options
 
+See [Central Idea > Passing Options](Central-Idea#passing-options) for how to use the `<opts>` parameter.
+
 - `{method} backward`: The tweening equation for animating from the target value back to the source value. Default: `te_swing`
 - `{GMTwerkBank} bank`: Specify a [custom bank](Helper-Hosted-vs-Self-Hosted#custom-banks) to enqueue into.
 - `{script} blend`: Specify a [blend kernel](Blend-Kernels) to use with the value. Default: None
