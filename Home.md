@@ -36,6 +36,7 @@ Welcome to the official GMTwerk 2 wiki!
 
 - [Delay](Delay): Run an action once after a certain period of time. Designed to replace one-shot alarms.
 - [Itinerary](Itinerary): Keep an internal countdown or countup clock, and execute actions at certain time points. Designed to replace timelines.
+- [QueueValue](QueueValue): Enqueue incoming values and release them one-by-one in fixed time intervals.
 - [Workflow](Workflow): Run an array of actions in order, starting the next when the current one is done.
 
 ### Looping
