@@ -1,6 +1,6 @@
 # Tween Equations
 
-Many GMTwerk actors such as [Tween](Tween), [Track](Track), [ShakeTwerk](ShakeTwerk) and [DubstepTwerk](DubstepTwerk) can optionally accept tween equations to modify their transitioning behaviours.
+Many GMTwerk actors such as [Tween](Tween), [Track](Track), and [DubstepTwerk](DubstepTwerk) can optionally accept tween equations to modify their transitioning behaviours.
 
 ## Robert Penner's Equations
 
