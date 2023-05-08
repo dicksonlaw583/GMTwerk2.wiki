@@ -48,5 +48,6 @@ Welcome to the official GMTwerk 2 wiki!
 ### Background Work
 
 - [LogValue](LogValue): Record historical values of a variable over time.
+- [QueueValue](QueueValue): Receive incoming values and release them one-by-one over time.
 - [WhenToggle](WhenToggle): Given a condition method, run some specified action when the condition changes from false to true or vice versa.
 - [WhenTrue](WhenTrue): Given a condition method, run some specified action and finish when the condition changes from false to true.
